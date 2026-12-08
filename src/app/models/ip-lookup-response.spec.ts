@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { IpLookupResponseTs } from './ip-lookup-response.ts';
+import { IpLookupResponse } from './ip-lookup-response';
 
-describe('IpLookupResponseTs', () => {
-  let component: IpLookupResponseTs;
-  let fixture: ComponentFixture<IpLookupResponseTs>;
+describe('IpLookupResponse', () => {
+  let component: IpLookupResponse;
+  let fixture: ComponentFixture<IpLookupResponse>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [IpLookupResponseTs],
+      imports: [IpLookupResponse],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(IpLookupResponseTs);
+    fixture = TestBed.createComponent(IpLookupResponse);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

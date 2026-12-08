@@ -8,7 +8,7 @@
   },
   "include": [
     "src/**/*.ts"
-  ],
+, "src/app/models/hacker/hacker.ts"  ],
   "exclude": [
     "src/**/*.spec.ts"
   ]
