@@ -1,5 +1,5 @@
 import { Component, input, output, computed } from '@angular/core';
-import { Hacker } from '../../models/hacker/hacker';
+import { Hacker } from '../../models/hacker';
 @Component({
   selector: 'app-hacker-list',
   imports: [],

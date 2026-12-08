@@ -7,7 +7,7 @@ import {
 } from '@angular/forms';
 import { finalize } from 'rxjs';
 import { IpLookup } from '../../services/ip-lookup';
-import { NewHacker } from '../../models/hacker/hacker';
+import { NewHacker } from '../../models/hacker';
 @Component({
   selector: 'app-hacker-form',
   imports: [ReactiveFormsModule],

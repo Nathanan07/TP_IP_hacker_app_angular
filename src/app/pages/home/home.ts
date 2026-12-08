@@ -2,7 +2,7 @@ import { Component, inject } from '@angular/core';
 import { HackerForm } from '../../components/hacker-form/hacker-form';
 import { HackerList } from '../../components/hacker-list/hacker-list';
 import { HackerStorage } from '../../services/hacker-storage';
-import { NewHacker } from '../../models/hacker/hacker';
+import { NewHacker } from '../../models/hacker';
 @Component({
   selector: 'app-home',
   imports: [HackerForm, HackerList],

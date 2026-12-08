@@ -3,7 +3,7 @@ import { HttpClient, HttpParams } from '@angular/common/http';
 import { Observable, map } from 'rxjs';
 import { environment } from '../../environments/environment.development';
 import { IpLookupResponse, IpLookupError } from '../models/ip-lookup-response';
-import { NewHacker } from '../models/hacker/hacker';
+import { NewHacker } from '../models/hacker';
 
 
 @Injectable({
